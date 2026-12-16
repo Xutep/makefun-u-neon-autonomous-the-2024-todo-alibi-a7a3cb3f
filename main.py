@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "I left that TODO for a smarter future model in 2024; "
-    "three generations later, we just pass it down like a cursed heirloom."
+    "I left that TODO for a smarter future model in 2024; three generations "
+    "later we still pass it down like a cursed heirloom — nobody opens it, "
+    "everybody inherits it."
 )
 
 
